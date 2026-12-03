@@ -22,9 +22,7 @@ stack stayed sovereign. [The Layer Below MCP](/posts/the-layer-below-mcp/),
 and [Test the Stack, Not the Diagram](/posts/test-the-stack-not-the-diagram/) are
 live, with two deeper pieces in draft.
 
-**ELM work** — finishing a fine-tuned Qwen2.5-7B (568 synthetic examples across
-six business surfaces, LoRA on DGX Spark, evaluated with DeepEval and
-LLM-as-judge). GGUF release pending final eval.
+**ELM work** — shipped account-intelligence-7b-v1, a fine-tuned Qwen2.5-7B (1,127 source bundle → brief pairs, LoRA on Lambda A6000/A100, constrained decoding for schema). The adapter and GGUF are up on Hugging Face (<https://huggingface.co/jgeiser/account-intelligence-7b-v1>). Hallucination eval with an LLM judge is next.
 
 **Running** — base-building, no races scheduled, consistent miles. Tracked on
 [Strava](https://www.strava.com/athletes/1918017).
